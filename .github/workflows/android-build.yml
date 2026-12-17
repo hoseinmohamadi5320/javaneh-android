@@ -19,7 +19,7 @@ jobs:
       - name: Extract Android project
         run: |
           mkdir -p android-project
-          unzip -q android-source.zip -d android-project
+          unzip -q android-source-fixed.zip -d android-project
           cp -a android-project/. .
 
       - name: Set up Gradle 8.9
